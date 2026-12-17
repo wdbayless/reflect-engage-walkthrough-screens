@@ -8,7 +8,7 @@ All names and details shown (Sarah Chen, Meridian Advisors, 2027 Meridian Leader
 | --- | --- |
 | a1-welcome.png | Welcome |
 | a2-contact-details.png | Your Contact Details |
-| a3-about-your-meeting.png | About Your Meeting |
+| a3-about-your-meeting-v2.png | About Your Meeting |
 | a4-privacy-level.png | Privacy Level |
 | a5-about-the-context-interview.png | About the Context Interview |
 | a6-question-screen.png | Context Interview question (Question 1 of 7) |
